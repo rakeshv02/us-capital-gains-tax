@@ -62,10 +62,42 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
     }
     </script>
       <meta name="robots" content="noindex, follow">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7039091592734005" crossorigin="anonymous"></script>
+<style id="tabutility-manual-ad-style">
+  .tabutility-manual-ad{box-sizing:border-box;position:static;width:calc(100% - 32px);max-width:860px;min-height:300px;margin:32px auto;padding:12px 0 16px;border-top:1px solid #94a3b844;border-bottom:1px solid #94a3b844;text-align:center;clear:both}
+  .tabutility-manual-ad-label{display:block;margin:0 0 12px;font:12px/1.5 system-ui,sans-serif;letter-spacing:.04em;opacity:.75}
+</style>
+<style id="tabutility-top-ad-style">
+  .tabutility-top-ad{box-sizing:border-box;position:static;width:calc(100% - 32px);max-width:860px;min-height:200px;margin:24px auto 32px;padding:8px 0 12px;border-bottom:1px solid #94a3b844;text-align:center;clear:both}
+  .tabutility-top-ad .adsbygoogle{display:block;width:100%;height:150px}
+  .tabutility-top-ad .tabutility-manual-ad-label{margin-bottom:8px}
+</style>
+<style id="reviewed-fifteen-touch-targets">input[type="number"],select,button{min-height:44px;box-sizing:border-box}</style>
+<!-- REVIEWED FIFTEEN ADS 2026 START -->
+<!-- REVIEWED FIFTEEN ADS 2026 END -->
 </head>
 <body style="margin:0;background:#f8faff;font-family:'Segoe UI',Arial,sans-serif">
 <div class="hub-link" style="max-width:900px;margin:12px auto 0;padding:0 16px"><a href="https://tabutility.com/us-tax/" style="color:#4f46e5;text-decoration:none;font-size:14px">← All US Tax Calculators</a></div>
 <div id="root"></div>
+<!-- TABUTILITY MANUAL AD START -->
+<aside id="tabutility-manual-ad" class="tabutility-manual-ad" aria-label="Advertisement">
+  <span class="tabutility-manual-ad-label">Advertisement</span>
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-7039091592734005"
+       data-ad-slot="1870807131"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+</aside>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+<!-- TABUTILITY MANUAL AD END -->
+<section id="tax-review-2026" aria-label="Tax year, assumptions and official sources" style="max-width:820px;margin:24px auto;padding:18px;box-sizing:border-box;background:#f1f5f9;color:#1a1a2e;font:14px/1.65 system-ui,sans-serif;border:1px solid #cbd5e1;border-radius:10px">
+<h2 style="font-size:17px;margin:0 0 8px">Tax year, assumptions and official sources</h2>
+<p style="margin:0 0 10px">2026 brackets. Enter other taxable ordinary income after deductions, not gross pay. NIIT is approximate because taxable income is not necessarily MAGI; it can apply to both short- and long-term investment gains. Excludes collectibles, depreciation recapture, losses and special exclusions.</p><p style="margin:0 0 10px">Reviewed December 16, 2026. Estimates are not personal tax advice.</p>
+<ul style="margin:0;padding-left:22px"><li><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" style="color:#4338ca">IRS 2026 income and capital-gains tables</a></li><li><a href="https://www.irs.gov/individuals/net-investment-income-tax" style="color:#4338ca">IRS NIIT rules</a></li></ul></section>
+
 <script type="text/babel">
 //<![CDATA[
 const { useState } = React;
@@ -73,17 +105,13 @@ function fmt(n){return '$'+Math.round(n).toLocaleString();}
 
 // 2026 long-term CGT brackets (0%, 15%, 20%)
 const LTCG_BRACKETS = {
-  single:      [{ limit: 48350, rate: 0 }, { limit: 533400, rate: 0.15 }, { limit: Infinity, rate: 0.20 }],
-  married:     [{ limit: 96700, rate: 0 }, { limit: 600050, rate: 0.15 }, { limit: Infinity, rate: 0.20 }],
-  hoh:         [{ limit: 64750, rate: 0 }, { limit: 566700, rate: 0.15 }, { limit: Infinity, rate: 0.20 }],
+  single:      [{ limit: 49450, rate: 0 }, { limit: 545500, rate: 0.15 }, { limit: Infinity, rate: 0.20 }],
+  married:     [{ limit: 98900, rate: 0 }, { limit: 613700, rate: 0.15 }, { limit: Infinity, rate: 0.20 }],
+  hoh:         [{ limit: 66200, rate: 0 }, { limit: 579600, rate: 0.15 }, { limit: Infinity, rate: 0.20 }],
 };
 
 // 2026 ordinary income brackets for short-term
-const ST_BRACKETS = {
-  single:  [{ limit: 11925, rate: 0.10 }, { limit: 48475, rate: 0.12 }, { limit: 103350, rate: 0.22 }, { limit: 197300, rate: 0.24 }, { limit: 250525, rate: 0.32 }, { limit: 626350, rate: 0.35 }, { limit: Infinity, rate: 0.37 }],
-  married: [{ limit: 23850, rate: 0.10 }, { limit: 96950, rate: 0.12 }, { limit: 206700, rate: 0.22 }, { limit: 394600, rate: 0.24 }, { limit: 501050, rate: 0.32 }, { limit: 751600, rate: 0.35 }, { limit: Infinity, rate: 0.37 }],
-  hoh:     [{ limit: 17000, rate: 0.10 }, { limit: 64850, rate: 0.12 }, { limit: 103350, rate: 0.22 }, { limit: 197300, rate: 0.24 }, { limit: 250500, rate: 0.32 }, { limit: 626350, rate: 0.35 }, { limit: Infinity, rate: 0.37 }],
-};
+const ST_BRACKETS = {single:[{limit:12400,rate:0.1},{limit:50400,rate:0.12},{limit:105700,rate:0.22},{limit:201775,rate:0.24},{limit:256225,rate:0.32},{limit:640600,rate:0.35},{limit:Infinity,rate:0.37}],married:[{limit:24800,rate:0.1},{limit:100800,rate:0.12},{limit:211400,rate:0.22},{limit:403550,rate:0.24},{limit:512450,rate:0.32},{limit:768700,rate:0.35},{limit:Infinity,rate:0.37}],hoh:[{limit:17700,rate:0.1},{limit:67450,rate:0.12},{limit:105700,rate:0.22},{limit:201750,rate:0.24},{limit:256200,rate:0.32},{limit:640600,rate:0.35},{limit:Infinity,rate:0.37}]};
 
 function taxOnGain(income, gain, brackets) {
   // Tax is on the gain that falls above current income band
@@ -124,7 +152,7 @@ function App() {
 
   // NIIT: 3.8% on lesser of (net investment income or MAGI exceeding threshold)
   const niitThreshold = filing === 'married' ? 250000 : 200000;
-  const niit = term === 'long' && inc + g > niitThreshold ? Math.min(g, inc + g - niitThreshold) * 0.038 : 0;
+  const niit = inc + g > niitThreshold ? Math.min(g, inc + g - niitThreshold) * 0.038 : 0;
 
   const stateTax = g * (Number(stateRate)||0) / 100;
   const totalTax = fedTax + niit + stateTax;
@@ -137,6 +165,24 @@ function App() {
         <span style={{color:'#fff',fontWeight:700,fontSize:15}}>⚡ Tabutility</span>
         <a href="https://tabutility.com" style={{color:'#a5b4fc',textDecoration:'none',fontSize:14}}>← All Tools</a>
       </nav>
+{/* TABUTILITY TOP AD START */}
+<aside id="tabutility-top-ad" className="tabutility-top-ad" aria-label="Advertisement">
+  <span className="tabutility-manual-ad-label">Advertisement</span>
+  <ins className="adsbygoogle" style={{display:'block',width:'100%',height:150}}
+       data-ad-client="ca-pub-7039091592734005" data-ad-slot="1870807131"
+       data-ad-format="horizontal" data-full-width-responsive="true"
+       ref={node => {
+         if (!node || node.dataset.manualAdQueued) return;
+         node.dataset.manualAdQueued = 'true';
+         setTimeout(() => {
+           if (!node.isConnected || node.hasAttribute('data-adsbygoogle-status')) return;
+           try { (window.adsbygoogle = window.adsbygoogle || []).push({}); }
+           catch (error) { console.warn('Top advertisement could not initialize', error); }
+         }, 0);
+       }} />
+</aside>
+{/* TABUTILITY TOP AD END */}
+
       <div style={{background:'linear-gradient(135deg,#1e3a5f,#1a56db)',padding:'28px 20px',textAlign:'center',color:'#fff'}}>
         <div style={{fontSize:36,marginBottom:8}}>🇺🇸</div>
         <h1 style={{margin:'0 0 6px',fontSize:22,fontWeight:900}}>US Capital Gains Tax</h1>
@@ -160,7 +206,7 @@ function App() {
             </select>
           </div>
 
-          {[['Other Income (W-2, etc.)','$',income,setIncome],['Capital Gain','$',gain,setGain]].map(([l,p,v,s])=>(
+          {[['Other Taxable Ordinary Income','$',income,setIncome],['Capital Gain','$',gain,setGain]].map(([l,p,v,s])=>(
             <div key={l} style={{marginBottom:12}}>
               <label style={{fontSize:13,fontWeight:600,color:'#374151',display:'block',marginBottom:6}}>{l}</label>
               <div style={{position:'relative'}}>
@@ -199,7 +245,7 @@ function App() {
           ))}
         </div>
         <div style={{background:'#eff6ff',borderRadius:12,padding:16,marginTop:16,fontSize:13,color:'#1e3a8a',lineHeight:1.6}}>
-          <strong>Long-term CGT rates 2026:</strong> 0% (income ≤$48,350 single/$96,700 MFJ), 15% up to $533,400/$600,050, 20% above. NIIT 3.8% applies when MAGI exceeds $200,000 ($250,000 MFJ). Short-term gains are taxed as ordinary income.
+          <strong>Long-term CGT rates 2026:</strong> 0% (income ≤$49,450 single/$98,900 MFJ), 15% up to $545,500/$613,700, 20% above. NIIT 3.8% applies when MAGI exceeds $200,000 ($250,000 MFJ). Short-term gains are taxed as ordinary income.
         </div>
       </div>
     </div>
@@ -277,7 +323,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(<App />);
 </div>
 <footer style="background:#1a1a2e;margin-top:48px;padding:28px 24px;text-align:center;font-family:'Segoe UI',system-ui,Arial,sans-serif;font-size:13px;color:#94a3b8;line-height:1.8">
 <div style="font-weight:700;color:#fff;font-size:15px">⚡ Tabutility</div>
-<div>Free, private, browser-based tools. No sign-up, no tracking.</div>
+<div>Free, browser-based tools. No sign-up. Advertising and analytics are explained in our privacy policy.</div>
 <div style="margin-top:6px"><a href="https://tabutility.com" style="color:#818cf8;font-weight:600;text-decoration:none">All Tools</a> · <a href="https://tabutility.com/blog/" style="color:#94a3b8;text-decoration:none">Blog</a> · <a href="https://tabutility.com/about/" style="color:#94a3b8;text-decoration:none">About</a> · <a href="https://tabutility.com/privacy-policy/" style="color:#94a3b8;text-decoration:none">Privacy</a> · <a href="https://tabutility.com/contact/" style="color:#94a3b8;text-decoration:none">Contact</a></div>
 <div style="margin-top:6px;color:#64748b">© 2026 Tabutility</div>
 
@@ -289,14 +335,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(<App />);
       <p style="margin-bottom:16px;color:#cbd5e1;">A key nuance: your long-term capital gains rate is determined by your total taxable income (ordinary income + long-term gains). If your ordinary income puts you in the 15% long-term rate bracket, your entire long-term gain is taxed at 15% — there's no 'filling up' of lower brackets with long-term gains because they're a separate rate schedule.</p>
 
       <div style="background:#0f172a;border:1px solid #334155;border-radius:12px;padding:28px;margin:32px 0;">
-        <h3 style="font-size:1.2rem;font-weight:600;color:#f1f5f9;margin-bottom:16px;">📊 Worked Example</h3>
-        <p style="color:#94a3b8;margin:0 0 12px;">Married filing jointly, $120,000 ordinary income, $50,000 long-term capital gain, 2026:</p>
-        <ul style="list-style:none;padding:0;margin:0;color:#cbd5e1;">
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Long-term CGT rate bracket: <strong style="color:#f1f5f9;">15%</strong> (income $96,701–$583,750 for MFJ)</li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Long-term CGT: <strong style="color:#f87171;">$7,500</strong> (15% × $50,000)</li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">NIIT (3.8%): <strong style="color:#f1f5f9;">$0</strong> (income below $250,000 MAGI threshold)</li>
-          <li style="padding:6px 0;">Effective CGT rate: <strong style="color:#f87171;">15%</strong></li>
-        </ul>
+        <h3 style="font-size:1.2rem;color:#f1f5f9;margin-bottom:16px">Worked example</h3><p style="color:#cbd5e1;line-height:1.7">2026 example: married filing jointly, $120,000 other taxable ordinary income and a $50,000 long-term gain produces $7,500 federal capital-gains tax (15%), excluding state tax. At MAGI of $170,000, no NIIT is due.</p>
       </div>
 
       <h3 style="font-size:1.4rem;font-weight:600;color:#f1f5f9;margin:32px 0 16px;">Common Use Cases</h3>
@@ -312,7 +351,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(<App />);
       <h3 style="font-size:1.4rem;font-weight:600;color:#f1f5f9;margin:32px 0 24px;">Frequently Asked Questions</h3>
       <div style="margin-bottom:24px;">
         <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">What are the long-term capital gains rates for 2026?</h4>
-        <p style="color:#cbd5e1;margin:0;">0% for single filers with taxable income up to ~$48,350 (MFJ up to ~$96,700). 15% for income up to ~$533,400 (MFJ ~$583,750). 20% above those thresholds. These amounts are indexed annually for inflation. High-income earners also pay the 3.8% Net Investment Income Tax, making the effective top rate 23.8%.</p>
+        <p style="color:#cbd5e1;margin:0;">0% for single filers with taxable income up to ~$49,450 (MFJ up to ~$98,900). 15% for income up to ~$545,500 (MFJ ~$583,750). 20% above those thresholds. These amounts are indexed annually for inflation. High-income earners also pay the 3.8% Net Investment Income Tax, making the effective top rate 23.8%.</p>
       </div>
       <div style="margin-bottom:24px;">
         <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">How long must I hold an asset for long-term treatment?</h4>
@@ -342,7 +381,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(<App />);
       "name": "What are the long-term capital gains rates for 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "0% for single filers with taxable income up to ~$48,350 (MFJ up to ~$96,700). 15% for income up to ~$533,400 (MFJ ~$583,750). 20% above those thresholds. These amounts are indexed annually for inflation. High-income earners also pay the 3.8% Net Investment Income Tax, making the effective top rate 23.8%."
+        "text": "0% for single filers with taxable income up to ~$49,450 (MFJ up to ~$98,900). 15% for income up to ~$545,500 (MFJ ~$583,750). 20% above those thresholds. These amounts are indexed annually for inflation. High-income earners also pay the 3.8% Net Investment Income Tax, making the effective top rate 23.8%."
       }
     },
     {
